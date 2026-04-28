@@ -1,0 +1,10 @@
+/* microfrontends-demo/components/footer/footer.css */
+
+/* 1: Footer centrado con borde superior */
+footer {
+  border-top: 1px solid #e9e9ee; background: white; padding: 12px 16px;
+  display: grid; place-items: center;
+}
+
+/* 2: Texto suave */
+small { opacity: 0.7; }

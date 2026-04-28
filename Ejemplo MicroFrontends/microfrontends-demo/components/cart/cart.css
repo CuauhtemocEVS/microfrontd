@@ -1,0 +1,21 @@
+/* microfrontends-demo/components/cart/cart.css */
+
+/* 1: Panel lateral con borde y padding */
+.cart { background: white; border: 1px solid #e9e9ee; border-radius: 12px; padding: 16px; }
+
+/* 2: Lista sin sangría grande */
+.list { margin: 10px 0; padding-left: 16px; }
+
+/* 3: Total destacado */
+.total { margin: 10px 0; }
+
+/* 4: Botón para limpiar carrito */
+.clear {
+  width: 100%; padding: 8px 10px; border: none; border-radius: 8px;
+  background: #ef4444; color: white; font-weight: 700; cursor: pointer;
+}
+
+/* 5: Estado deshabilitado */
+.clear[disabled] {
+  background: #e5e7eb; color: #999; cursor: not-allowed;
+}

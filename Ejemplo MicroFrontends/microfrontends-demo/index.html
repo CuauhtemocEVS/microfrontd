@@ -1,0 +1,33 @@
+<!-- microfrontends-demo/index.html -->
+<!doctype html> <!-- 1: Indicamos el tipo de documento HTML5 -->
+<html lang="es"> <!-- 2: Idioma del documento -->
+<head> <!-- 3: Encabezado del HTML (metadatos y recursos) -->
+  <meta charset="utf-8"> <!-- 4: Codificación UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 5: Responsive -->
+  <title>Micro-frontends demo</title> <!-- 6: Título de la pestaña -->
+  <link rel="stylesheet" href="./shell/shell.css"> <!-- 7: Estilos generales del shell -->
+</head>
+<body> <!-- 8: Cuerpo de la página -->
+
+  <!-- 9: Contenedor principal que compone los micro-frontends -->
+  <div class="layout">
+    <!-- 10: Cada etiqueta es un micro-frontend distinto -->
+    <app-header></app-header>        <!-- 11: Encabezado (marca / buscador) -->
+    <main>                           <!-- 12: Área de contenido principal -->
+      <products-list></products-list> <!-- 13: Listado de productos -->
+      <cart-panel></cart-panel>       <!-- 14: Carrito -->
+    </main>
+    <app-footer></app-footer>        <!-- 15: Pie de página -->
+  </div>
+
+  <!-- 16: Bus de eventos simple para comunicar micro-frontends -->
+  <script type="module" src="./shared/bus.js"></script>
+  <!-- 17: Registro de cada micro-frontend (definen custom elements) -->
+  <script type="module" src="./components/header/header.js"></script>
+  <script type="module" src="./components/products/products.js"></script>
+  <script type="module" src="./components/cart/cart.js"></script>
+  <script type="module" src="./components/footer/footer.js"></script>
+  <!-- 18: Lógica del shell (si quisieras navegación, estado global, etc.) -->
+  <script type="module" src="./shell/shell.js"></script>
+</body>
+</html>

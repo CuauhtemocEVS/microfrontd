@@ -1,0 +1,31 @@
+/* microfrontends-demo/components/products/products.css */
+
+/* 1: Sección con título y grid */
+.products { background: white; border: 1px solid #e9e9ee; border-radius: 12px; padding: 16px; }
+.products h2 { margin-bottom: 12px; }
+
+/* 2: Grid de tarjetas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+/* 3: Tarjeta individual */
+.card {
+  border: 1px solid #eee; border-radius: 10px; padding: 12px;
+  display: grid; gap: 8px;
+}
+
+/* 4: Tipos de texto */
+.title { font-weight: 600; }
+.price { opacity: 0.8; }
+
+/* 5: Botón primario */
+button {
+  cursor: pointer; border: none; border-radius: 8px; padding: 8px 10px;
+  background: #3b82f6; color: white; font-weight: 600;
+}
+
+/* 6: Mensaje vacío */
+.empty { margin-top: 8px; opacity: 0.7; }

@@ -1,0 +1,23 @@
+/* microfrontends-demo/shell/shell.css */
+
+/* 1: Reset básico para consistencia visual */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* 2: Fuente y color de fondo general del shell */
+body { font-family: system-ui, sans-serif; background: #f7f7fb; color: #222; }
+
+/* 3: Layout en columna: header, main, footer */
+.layout { display: grid; grid-template-rows: auto 1fr auto; min-height: 100dvh; }
+
+/* 4: Área principal con grid para productos y carrito */
+main {
+  display: grid;
+  grid-template-columns: 1fr 320px; /* 5: Columna amplia (productos) + columna lateral (carrito) */
+  gap: 16px;                         /* 6: Separación entre columnas */
+  padding: 16px;                     /* 7: Respirito alrededor */
+}
+
+/* 8: Ajuste responsivo para pantallas pequeñas: carrito debajo */
+@media (max-width: 800px) {
+  main { grid-template-columns: 1fr; }
+}

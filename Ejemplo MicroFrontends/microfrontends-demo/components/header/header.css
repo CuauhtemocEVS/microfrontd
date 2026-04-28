@@ -1,0 +1,22 @@
+/* microfrontends-demo/components/header/header.css */
+
+/* 1: Fondo, borde inferior y layout horizontal */
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px; background: white; border-bottom: 1px solid #e9e9ee;
+}
+
+/* 2: Marca visible */
+.brand { font-weight: 700; }
+
+/* 3: Contenedor del buscador */
+.search {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #f1f1f6; border-radius: 8px; padding: 6px 10px;
+}
+
+/* 4: Input sin bordes, ancho fijo razonable */
+.search input {
+  border: none; outline: none; background: transparent;
+  width: 240px;
+}
